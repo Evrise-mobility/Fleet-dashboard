@@ -85,11 +85,11 @@ function render(){
  filters();
  const A=FLEET.filter(r=>inScope(r));
  const run=A.filter(r=>r.scenario==='Normal Run'||r.scenario==='Covered by Substitute');
- const earn=sum(A,'earn'),exp=sum(A,'exp'),trips=sum(A,'trips'),mg=sum(A,'mgRecv');
+ const earn=sum(A,'earn'),exp=sum(A,'exp'),trips=sum(A,'trips');
  const k=[['Total earnings',fmt(earn),`${run.length} running vehicle-days`],['Expenses',fmt(exp),`${(exp/Math.max(earn,1)*100).toFixed(1)}% of earnings`],
  ['Net after expenses',fmt(earn-exp),'earnings − expenses'],['Avg per running day',fmt(earn/Math.max(run.length,1)),'per vehicle'],
  ['Trips',trips.toLocaleString('en-IN'),`${(trips/Math.max(run.length,1)).toFixed(1)} per running day`],
- ['Idle vehicle-days',A.length-run.length,'off, breakdown, not operated'],['MG still receivable',fmt(mg),'marked "No"']];
+ ['Idle vehicle-days',A.length-run.length,'off, breakdown, not operated']];
  $('kpis').innerHTML=k.map(x=>`<div class="card kpi"><div class="l">${x[0]}</div><div class="v">${x[1]}</div><div class="n">${x[2]}</div></div>`).join('');
 
  // daily
@@ -131,11 +131,11 @@ function render(){
  $('plat').innerHTML='<div class="sub">Platform</div>'+hbars(grp('platform'),'--s1',compact)+'<div class="sub" style="margin-top:10px">Hub</div>'+hbars(grp('hub'),'--s3',compact);
 
  // table
- const cols=[['vehicle','Vehicle'],['brand','Brand'],['days','Days'],['run','Running'],['earn','Earnings'],['exp','Expenses'],['net','Net'],['trips','Trips'],['avg','Avg/run day'],['idle','Idle days'],['mg','MG due']];
+ const cols=[['vehicle','Vehicle'],['brand','Brand'],['days','Days'],['run','Running'],['earn','Earnings'],['exp','Expenses'],['net','Net'],['trips','Trips'],['avg','Avg/run day'],['idle','Idle days']];
  const T=DATA.vehicles.map(v=>{const a=A.filter(r=>r.vehicle===v);if(!a.length)return null;const rn=a.filter(r=>r.scenario==='Normal Run'||r.scenario==='Covered by Substitute').length,e=sum(a,'earn'),x=sum(a,'exp');
-  return{vehicle:v,brand:a[0].brand,days:a.length,run:rn,earn:e,exp:x,net:e-x,trips:sum(a,'trips'),avg:e/Math.max(rn,1),idle:a.length-rn,mg:sum(a,'mgRecv')}}).filter(Boolean);
+  return{vehicle:v,brand:a[0].brand,days:a.length,run:rn,earn:e,exp:x,net:e-x,trips:sum(a,'trips'),avg:e/Math.max(rn,1),idle:a.length-rn}}).filter(Boolean);
  const [sk,sd]=st.sort;T.sort((a,b)=>typeof a[sk]==='string'?-sd*a[sk].localeCompare(b[sk]):-sd*(b[sk]-a[sk]));
- const money=new Set(['earn','exp','net','avg','mg']);
+ const money=new Set(['earn','exp','net','avg']);
  $('tbl').innerHTML=`<thead><tr>${cols.map(c=>`<th data-s="${c[0]}">${c[1]}${st.sort[0]===c[0]?(st.sort[1]<0?' ↓':' ↑'):''}</th>`).join('')}</tr></thead><tbody>${T.map(r=>`<tr>${cols.map(c=>`<td class="${c[0]==='net'?(r.net>=0?'pos':'neg'):''}">${money.has(c[0])?fmt(r[c[0]]):(typeof r[c[0]]==='number'?r[c[0]].toLocaleString('en-IN'):esc(r[c[0]]))}</td>`).join('')}</tr>`).join('')}</tbody>`;
  $('tbl').querySelectorAll('th').forEach(h=>h.onclick=()=>{const k=h.dataset.s;st.sort=[k,st.sort[0]===k?-st.sort[1]:-1];render()});
  remarks();
