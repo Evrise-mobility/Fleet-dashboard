@@ -11,7 +11,7 @@ Static dashboard (single `index.html`, no server needed) built from the fleet MI
 ## Deploy on GitHub Pages
 1. Create a new repo on GitHub and upload all these files (keep the folder structure).
 2. Repo **Settings → Pages → Build and deployment → Source: Deploy from a branch**, branch `main`, folder `/ (root)` → Save.
-3. After a minute the site is live at `https://<your-username>.github.io/<repo-name>/`.
+3. After a minute the site is live at `https://evrise-mobility.github.io/Fleet-dashboard/`.
 
 ## Update with new data
 Replace the CSV in `data/`, then run:
