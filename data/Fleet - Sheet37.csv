@@ -246,8 +246,8 @@ Date,Day,Vehicle Hub,Vehicle No.,ID,Platform,Vehicle Brand,Actual Driver,Driver 
 19/10/2026,Monday,Ghazipur,DL51EV0596,ID:0596,Delhivery,Euler HiLoad ,Guddu,Present,Running,Own Driver,1757,,1733,,2,292,No,No,1757,,No New Challan,300,,,,,We have raised the issue for MG not received due to no. of trips : 2
 19/10/2026,Monday,Ghazipur,DL51GD5909,ID: 1556,Delhivery,Piagyio Ape FX,Anand,Present,Running,Own Driver,2016,1306,627,,3,33,Yes,,2049,,No New Challan,,,,,,
 19/10/2026,Monday,Ghazipur,DL51EV1776,ID:0707,Delhivery,Euler HiLoad ,Mukesh,Present,Running,Own Driver,1210,,1040,,2,839,Yes,,2049,,No New Challan,,,,,,"Mukesh's 2nd order at around 2:10 PM was cancelled by shipper cause cx was asking for one of their guy to sit w/driver. Driver refused, so cx cancelled"
-20/10/2026,Tuesday,Ghazipur,HR55AU8105,ID:8105,Delhivery,Bajaj Maxima C,Anil Kumar,Present,Running,Own Driver,1025,1085,,,1,1024,No,Awaited,1025,,No New Challan,300,,,,,We have raised the issue for MG not received due to no. of trips : 1
-20/10/2026,Tuesday,Ghazipur,HR55AU5525,ID:5525,Delhivery,Bajaj Maxima C,Arjun Singh,Present,Running,Own Driver,1332,,1411,,1,717,No,Awaited,1332,,No New Challan,300,,,,,We have raised the issue for MG not received due to no. of trips : 1
+20/10/2026,Tuesday,Ghazipur,HR55AU8105,ID:8105,Delhivery,Bajaj Maxima C,Anil Kumar,Present,Running,Own Driver,1025,1085,,,1,1024,Yes,Awaited,2049,,No New Challan,300,,,,,We have raised the issue for MG not received due to no. of trips : 1
+20/10/2026,Tuesday,Ghazipur,HR55AU5525,ID:5525,Delhivery,Bajaj Maxima C,Arjun Singh,Present,Running,Own Driver,1332,,1411,,1,717,Yes,Awaited,2049,,No New Challan,300,,,,,We have raised the issue for MG not received due to no. of trips : 1
 20/10/2026,Tuesday,Ghazipur,DL1LAP0707,ID: 0707(Porter),Porter,Euler HiLoad ,Deepak,Present,Running,Own Driver,1800,114,1086,,2,,,,1800,,No New Challan,,,,,,
 20/10/2026,Tuesday,Ghazipur,DL51EV0596,ID:0596,Delhivery,Euler HiLoad ,Guddu,Present,Running,Own Driver,1930,1089,857,,3,120,Yes,,2050,,No New Challan,,,,,,
 20/10/2026,Tuesday,Ghazipur,DL51GD5909,ID: 1556,Delhivery,Piagyio Ape FX,Anand,Present,Running,Own Driver,713,,746,,1,1336,Yes,,2049,,No New Challan,300,,,,,We have raised the issue for MG not received due to no. of trips : 1
@@ -419,7 +419,7 @@ Date,Day,Vehicle Hub,Vehicle No.,ID,Platform,Vehicle Brand,Actual Driver,Driver 
 22/11/2026,Sunday,Ghazipur,DL51GD9751,,,Euler HiLoad ,,,,,,,,,,,,,,,No New Challan,,,,,,Vehicle DL51GD9751 arrived at Ghazipur hub in replacement of vehicle 1776 
 22/11/2026,Sunday,Ghazipur,DL51EV0596,ID:0707,Porter,Euler HiLoad ,Anil Kumar,Present,Running,Own Driver,1430,740,776,,2,,,,1430,,No New Challan,,,,,,
 22/11/2026,Sunday,,DL51EV1776,,,Euler HiLoad ,,,,,,,,,,,,,,,No New Challan,,,,,,Vehicle 1776 is replaced with Vehicle 9751 and taken back from ghazipur hub due to poor battery performance
-23/11/2026,Monday,Ghazipur,HR55AU5525,ID: 5525,Delhivery,Bajaj Maxima C,Arjun Singh,Present,Running,Own Driver,1936,1994,,,1,114,No,Awaited,1936,,No New Challan,300,,,,,
+23/11/2026,Monday,Ghazipur,HR55AU5525,ID: 5525,Delhivery,Bajaj Maxima C,Arjun Singh,Present,Running,Own Driver,1936,1994,,,1,114,Yes,Awaited,2050,,No New Challan,300,,,,,
 23/11/2026,Monday,Ghazipur,DL51GD9751,ID: 7398,Porter,Euler HiLoad ,Deepak,Present,Running,Own Driver,2412,649,2197,,2,,,,2412,,No New Challan,,,,,,
 23/11/2026,Monday,Ghazipur,DL51EV0596,ID: 8105,Delhivery,Euler HiLoad ,Anil Kumar,Present,Running,Own Driver,1909,515,1358,,3,141,Yes,,2050,,No New Challan,,,,,,
 24/11/2026,Tuesday,Ghazipur,HR55AU5525,,,Bajaj Maxima C,,,,,,,,,,,,,,,No New Challan,,,,,,"The vehicle wasn't operated because it had to be returned to Driveo. So, it was parked at the Ghazipur hub for inspection."
